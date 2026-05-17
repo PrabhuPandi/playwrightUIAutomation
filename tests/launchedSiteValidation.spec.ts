@@ -13,7 +13,7 @@ test("Title validatation @title", async ({ page }) => {
 test("URL validatation1", async ({ page }) => {
     await page.goto("https://testautomationpractice.blogspot.com/");
       // Printing the page title
-      const pageTitle= await page.title();
-      console.log("Page URL is "+await page.title()) ;
+     // const pageTitle= await page.title();
+     // console.log("Current Page URL is "+await page.title()) ;
       await expect(page).toHaveURL('https://testautomationpractice.blogspot.com/');
   });
