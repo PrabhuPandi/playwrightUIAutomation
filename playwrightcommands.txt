@@ -1,4 +1,8 @@
 history
+	git config --list
+  git config --global user.email "prabhupandi@gmail.com"
+  git config --global user.name "PrabhuPandi"
+
 
 npm init playwright@latest
 npx playwright install -> install browser
@@ -9,7 +13,8 @@ npx playwright test --project=chromium --workers=4 --headed
 npx playwright test titleValidation.spec.ts  --project=chromium --workers=4 --headed 
 npx playwright test --headed --project=chromium_tst -g "URL validatation1 // In config project name will be any name not exactly chromium 
 npx playwright test --grep-invert "slow test" //--grep-invert to run everything except tests matching a certain name.
- 
+npx playwright test --list // it shows project browser/name > with test case file > fucntion name
+npx playwrght test --only-changed //
  
  
  
